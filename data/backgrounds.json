@@ -1,0 +1,246 @@
+{
+  "backgrounds": [
+    {
+      "id": "bg01_norman_motte",
+      "name": "Norman Motte-and-Bailey Castle",
+      "ko": "노르만 목조 모트-앤-베일리 성",
+      "era": "11th c.",
+      "pages": [
+        4
+      ],
+      "hist_note": "11세기 초기 성채: 인공 흙언덕(Motte) 위 목조 망루와 아래 울타리(Bailey)·해자 구조.",
+      "token": "11th-century Norman motte-and-bailey castle on a grassy earthen mound with timber keep tower, wooden palisade walls, muddy courtyard bailey, surrounding water-filled ditch"
+    },
+    {
+      "id": "bg02_concentric_castle",
+      "name": "Stone Concentric Castle",
+      "ko": "석조 동심원 성 (외성·내성)",
+      "era": "13th c.",
+      "pages": [
+        4,
+        5,
+        12
+      ],
+      "hist_note": "이중 석벽과 둥근 탑, 넓은 해자, 도개교를 갖춘 13세기 완숙기 석조 성채.",
+      "token": "majestic 13th-century stone concentric medieval castle with double rings of crenellated limestone curtain walls, round watchtowers, wide water-filled moat, wooden drawbridge"
+    },
+    {
+      "id": "bg03_gatehouse_drawbridge",
+      "name": "Castle Gatehouse, Drawbridge & Portcullis",
+      "ko": "성문 · 도개교 · 철격자문",
+      "era": "13th–14th c.",
+      "pages": [
+        5,
+        11
+      ],
+      "hist_note": "해자 위 도개교(Drawbridge), 쇠창살 철격자문(Portcullis), 위쪽 살인구멍(Murder Holes) 방어 구조.",
+      "token": "fortified medieval stone castle gatehouse with heavy iron-grated portcullis raised halfway, timber drawbridge with iron chains spanning moat, arrow loops flanking twin stone towers"
+    },
+    {
+      "id": "bg04_battlements",
+      "name": "Castle Battlements & Arrow Loops",
+      "ko": "성벽 흉벽과 총안(화살구멍)",
+      "era": "13th–14th c.",
+      "pages": [
+        5,
+        10,
+        11
+      ],
+      "hist_note": "병사들이 몸을 숨기며 활을 쏘는 흉벽(Crenellations)과 좁은 수직 총안(Arrow Loops).",
+      "token": "high limestone castle battlements wall-walk with crenellated merlons, narrow vertical arrow loops overlooking green valley and distant forest, iron braziers"
+    },
+    {
+      "id": "bg05_stone_keep",
+      "name": "Central Stone Keep",
+      "ko": "중앙 주성채 (석조 킵)",
+      "era": "12th–13th c.",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "hist_note": "영주 가족이 거주하며 최후의 방어선 역할을 하는 두꺼운 사각 석조 주성채(Keep).",
+      "token": "massive 12th-century square limestone castle keep rising above inner bailey courtyard, narrow arched windows, external stone stairway, weathered medieval masonry"
+    },
+    {
+      "id": "bg06_great_hall",
+      "name": "Castle Great Hall Feast",
+      "ko": "성채 대연회장 (그레이트 홀)",
+      "era": "13th–14th c.",
+      "pages": [
+        6,
+        7
+      ],
+      "hist_note": "골풀(rushes) 깐 돌바닥, 긴 목제 식탁, 벽면 모직 태피스트리, 대형 벽난로와 촛불.",
+      "token": "grand medieval castle Great Hall with high timber beam ceiling, woven wool tapestries on limestone walls, rush-strewn stone floor, long oak trestle banquet tables with pewter goblets and crackling stone hearth"
+    },
+    {
+      "id": "bg07_castle_kitchen",
+      "name": "Medieval Castle Kitchen",
+      "ko": "성채 대형 주방",
+      "era": "13th–14th c.",
+      "pages": [
+        6
+      ],
+      "hist_note": "거대한 벽난로 쇠꼬치, 무쇠 솥, 허브 다발, 참나무 조리대가 있는 분주한 중세 주방.",
+      "token": "bustling medieval stone castle kitchen with massive walk-in fireplace hearth, iron spit turning over embers, hanging copper cauldrons, dried herbs, oak prep tables with bread loaves"
+    },
+    {
+      "id": "bg08_solar_bedroom",
+      "name": "Lord & Lady's Solar Chamber",
+      "ko": "영주 부부의 침실 (솔라)",
+      "era": "13th–14th c.",
+      "pages": [
+        6
+      ],
+      "hist_note": "추위를 막는 두꺼운 휘장 침대, 나무 궤짝, 태피스트리, 작은 아치형 창문.",
+      "token": "cozy medieval castle solar bedchamber with heavy draped wool canopy bed, carved oak clothing chest, woven wall tapestry, stone fireplace, arched window with wooden shutters"
+    },
+    {
+      "id": "bg09_dungeon",
+      "name": "Stone Castle Dungeon",
+      "ko": "성채 지하 감옥 (던전)",
+      "era": "13th c.",
+      "pages": [
+        5,
+        6
+      ],
+      "hist_note": "두꺼운 석벽과 철창, 횃불 불빛이 비치는 차가운 지하 석실.",
+      "token": "dim medieval limestone castle basement dungeon chamber with heavy iron-barred oak door, damp stone arches, straw on stone floor, warm flickering iron wall sconce torch"
+    },
+    {
+      "id": "bg10_courtyard_bailey",
+      "name": "Inner Bailey Courtyard & Stables",
+      "ko": "성 안뜰(베일리)과 마구간",
+      "era": "13th–14th c.",
+      "pages": [
+        4,
+        6,
+        8
+      ],
+      "hist_note": "대장간·마구간·우물·무기고가 모여 자급자족하던 성채 내부 안뜰.",
+      "token": "lively medieval castle inner bailey courtyard with cobblestone path, timber-framed horse stables, stone well, hay carts, chickens, surrounded by tall limestone curtain walls"
+    },
+    {
+      "id": "bg11_blacksmith_forge",
+      "name": "Medieval Armorer's Forge",
+      "ko": "갑옷 대장간 (포지)",
+      "era": "14th c.",
+      "pages": [
+        6,
+        9,
+        10
+      ],
+      "hist_note": "화덕·풀무·모루·담금질 물통과 제작 중인 판금갑옷 부품들이 놓인 중세 대장간.",
+      "token": "authentic 14th-century medieval armorer blacksmith forge with glowing charcoal hearth, leather bellows, heavy iron anvil, steel plate armor pieces and tongs on timber workbench"
+    },
+    {
+      "id": "bg12_medieval_village",
+      "name": "Feudal Manor Village & Fields",
+      "ko": "봉건 영지 마을과 농지",
+      "era": "12th–14th c.",
+      "pages": [
+        3,
+        6
+      ],
+      "hist_note": "초가지붕 흙벽 오두막(Wattle-and-Daub), 3포제 경작지, 멀리 언덕 위 석조 성.",
+      "token": "medieval European feudal village with thatched-roof wattle-and-daub cottages, muddy dirt lanes, plowed strip farmland fields, sheep grazing, distant stone castle on hilltop"
+    },
+    {
+      "id": "bg13_market_fair",
+      "name": "Medieval Festival & Market Fair",
+      "ko": "중세 축제와 정기 시장",
+      "era": "13th–14th c.",
+      "pages": [
+        7
+      ],
+      "hist_note": "천막 가판대, 향신료·직물·도자기 상인, 악사와 구경꾼이 모인 활기찬 중세 장터.",
+      "token": "vibrant medieval market fair outside castle walls with striped linen merchant tents, wooden stalls displaying wool cloth, pottery, and spices, festive banners fluttering in daylight"
+    },
+    {
+      "id": "bg14_jousting_lists",
+      "name": "Tournament Jousting Lists",
+      "ko": "마상창시합 경기장 (리스트)",
+      "era": "14th c.",
+      "pages": [
+        7,
+        8,
+        10
+      ],
+      "hist_note": "중앙 목제 울타리(Tilt barrier), 귀족 관람석 파빌리온, 문장 깃발이 늘어선 마상창시합장.",
+      "token": "medieval tournament jousting lists arena with central timber tilt barrier, colorful heraldic pavilion tents, tiered wooden spectator stands, pennants waving under crisp sky"
+    },
+    {
+      "id": "bg15_chapel_dubbing",
+      "name": "Castle Stone Chapel",
+      "ko": "성채 예배당 (기사 서임식)",
+      "era": "13th–14th c.",
+      "pages": [
+        6,
+        8
+      ],
+      "hist_note": "기사가 서임 전날 밤 철야 기도를 올리던 아치형 석조 예배당과 스테인드글라스.",
+      "token": "serene medieval stone castle chapel interior with vaulted stone ceiling, tall narrow lancet stained-glass windows, beeswax altar candles, carved oak pews"
+    },
+    {
+      "id": "bg16_training_yard",
+      "name": "Knight Training Yard (Quintain)",
+      "ko": "기사 훈련장 (퀸테인 표적)",
+      "era": "13th–14th c.",
+      "pages": [
+        8,
+        10
+      ],
+      "hist_note": "회전 목제 표적(Quintain), 목검 훈련대, 활쏘기 과녁이 설치된 성채 훈련장.",
+      "token": "dusty medieval castle training yard with rotating wooden quintain jousting dummy, straw archery targets, wooden weapon racks, timber fence beside stone castle wall"
+    },
+    {
+      "id": "bg17_siege_field",
+      "name": "Medieval Siege Camp & Trebuchet",
+      "ko": "공성 진지와 트레뷰셋 투석기",
+      "era": "13th–14th c.",
+      "pages": [
+        11
+      ],
+      "hist_note": "성채 외곽 들판에 세워진 거대한 목조 평형추 트레뷰셋, 공성탑, 방패벽(Mantlet)과 군막.",
+      "token": "historical medieval siege encampment in misty meadow facing distant stone castle, towering timber counterweight trebuchet, wheeled wooden siege tower, canvas pavilions, defensive timber mantlets"
+    },
+    {
+      "id": "bg18_gunpowder_breach",
+      "name": "Late Medieval Bombard Battery",
+      "ko": "중세 말 화약 대포(봄바드) 진지",
+      "era": "15th c.",
+      "pages": [
+        12
+      ],
+      "hist_note": "석조 성벽 시대의 종말을 알린 15세기 초기 주철·청동 대포(Bombard)와 석제 포탄.",
+      "token": "15th-century late medieval artillery position with heavy cast-iron bombard cannon mounted on oak timber carriage, stacked carved stone cannonballs, wisp of black powder smoke, distant weathered stone castle"
+    },
+    {
+      "id": "bg19_monastery_scriptorium",
+      "name": "Monastery Scriptorium",
+      "ko": "수도원 필사실 (스크립토리움)",
+      "era": "12th–14th c.",
+      "pages": [
+        3,
+        13
+      ],
+      "hist_note": "아치형 창문 빛 아래 경사진 목제 책상, 양피지 두루마리, 채식 필사본이 놓인 수도원 필사실.",
+      "token": "quiet medieval monastery scriptorium with sloped oak writing desks, illuminated parchment manuscripts, inkwells, goose quills, natural daylight streaming through stone arched windows"
+    },
+    {
+      "id": "bg20_museum_armor_hall",
+      "name": "Modern Medieval Museum Armor Hall",
+      "ko": "현대 박물관 중세 갑옷·성채 전시실",
+      "era": "Modern Research",
+      "pages": [
+        1,
+        2,
+        12,
+        13
+      ],
+      "hist_note": "잭과 애니가 자료를 조사하는 박물관 중세 전시관: 유리 케이스 속 실제 판금갑옷, 검, 성채 축소 모형.",
+      "token": "bright modern museum Arms and Armor exhibition hall with glass display cases holding authentic medieval steel plate armor, historical swords, heraldic banners, and detailed stone castle architectural scale model"
+    }
+  ]
+}
